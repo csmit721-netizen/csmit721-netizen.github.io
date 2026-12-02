@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="icon" href="../images/favicon.ico">
+
+        <title>Christa Smith's Designs | Home</title>
+
+        <style>
+            /* general styling */
+            body {
+                background-color: #F3EDE5;
+                color: #211C19;
+                font-family: Arial, Georgia, sans-serif;
+                margin: 0 auto;
+                max-width: 1200px;
+                line-height: 1.6;
+            }
+
+            h1, h2, h3 {
+                font-family: Georgia, serif;
+            }
+
+            /* header and logo */
+            header {
+                background-color: #211C19;
+                color: #F3EDE5;
+                padding: 35px 15px;
+                text-align: center;
+            }
+
+            header h1 {
+                display: inline-block;
+                vertical-align: middle;
+                margin: 0 15px;
+                font-size: 38px;
+            }
+
+            header img {
+                width: 85px;
+                height: auto;
+                vertical-align: middle;
+            }
+
+            /* main content */
+            main {
+                max-width: 850px;
+                margin: 30px auto;
+                padding: 20px;
+            }
+
+            h2 {
+                color: #49372E;
+                text-align: center;
+                font-size: 30px;
+            }
+
+            h3 {
+                color: #806653;
+                margin-top: 30px;
+            }
+
+            p {
+                margin: 15px 0;
+            }
+
+            /* slogan class used to style the tagline separate from regular paragraphs */
+            .slogan {
+                color: #806653;
+                text-align: center;
+                font-size: 19px;
+                font-weight: bold;
+            }
+
+            /* link colors */
+            a {
+                color: #49372E;
+            }
+
+            a:visited {
+                color: #49372E;
+            }
+
+            a:hover {
+                color: #806653;
+            }
+
+            a:focus {
+                color: #806653;
+            }
+
+            /* section separators */
+            section {
+                border-top: 2px solid #C2A88E;
+                padding: 20px 0;
+            }
+
+            /* custom list bullets */
+            ul {
+                list-style: none;
+                padding-left: 10px;
+            }
+
+            li {
+                margin: 10px 0;
+            }
+
+            li::before {
+                content: "✦ ";
+                color: #806653;
+                font-weight: bold;
+            }
+
+            /* contact class used to give the contact info its own bg and border */
+            .contact {
+                background-color: white; /*to separate from rest of page*/
+                border-left: 5px solid #806653;
+                border-radius: 8px;
+                padding: 20px;
+                text-align: center;
+            }
+
+            .contact strong {
+                color: #49372E;
+            }
+
+            /* footer */
+            footer {
+                background-color: #211C19;
+                color: #F3EDE5;
+                text-align: center;
+                padding: 20px;
+                margin-top: 30px;
+            }
+
+            footer p {
+                margin: 0;
+            }
+
+            /* mobile layout */
+            @media (max-width: 600px) {
+                header h1 {
+                    font-size: 27px;
+                }
+
+                header img {
+                    width: 65px;
+                }
+
+                main {
+                    padding: 15px;
+                }
+            }
+        </style>
+
+        <script src="https://lint.page/kit/4d0fe3.js"
+        crossorigin="anonymous"></script>
+    </head>
+
+    <body>
+        <header>
+            <img src="../images/dalmatian.webp" alt="Dalmation company logo">
+            <h1>Christa Smith's Designs</h1>
+        </header>
+
+        <main>
+            
+            <h2>Home</h2>
+
+            <!--class to link to the style sheet to give it a  different style-->
+            <p class="slogan">
+
+                <em>"Design made simple and affordable!"</em>
+            </p>
+
+
+            <section>
+                <h3>Who I Am</h3>
+
+                <p>
+                    Christa Smith's Designs is a creative design firm focused on
+                    making simple, affordable, and modern webpage designs,
+                    improvements, and branding. We create websites that are
+                    visually appealing and easy for visitors to navigate and use.
+                </p>
+            </section>
+
+            <section>
+                <h3>Amazing Things About My Design Firm!</h3>
+
+                <ul>
+                    <li>Simple and easy-to-use website designs</li>
+                    <li>Affordable services for small businesses</li>
+                    <li>Creative designs made for each client</li>
+                    <li>Mobile-friendly website layouts</li>
+                    <li>Clean and organized pages</li>
+                    <li>Friendly and reliable customer service</li>
+                    <li>Attention to detail</li>
+                </ul>
+            </section>
+            
+            <section>
+                <h3>How I Can Help You</h3>
+
+                <p>
+                    I can help clients create a website from the beginning 
+                    or improve an existing site. Whether you need a fresh 
+                    design, better organization, or a more user-friendly 
+                    experience, I can help bring your ideas to life!
+                </p>
+            </section>
+
+            <section>
+                <h3>Contact Us</h3>
+
+                <!--class to link to style sheet to give it a different style-->
+                <article class="contact">
+                    <p>
+                        <strong>Phone:</strong> (704) 555-6767
+                    </p>
+
+                    <p>
+                        <strong>Email:</strong> contact@christasmithsdesigns.com 
+                    </p>
+
+                    <p>
+                        <strong>Address:</strong> 111 Fake Design Street, Charlotte, NC 28223
+                    </p>
+                </article>
+            </section>
+        </main>
+
+        <footer>
+            <p>
+                <em>
+                    Page created by Christa Smith's Designs ©2026 | 
+                </em>
+            </p>
+        </footer>
+
+        <script
+        src="https://divonbriesen.github.io/teaching/tools/standards-check.js"
+        defer>
+    </script>
+    </body>
+</html>
