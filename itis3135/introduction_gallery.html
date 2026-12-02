@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Christa Smith's Crazy Snake | ITIS3135 | Class Introduction Gallery</title>
+
+    <link rel="stylesheet" href="styles/default.css">
+    <link rel="stylesheet" href="styles/introduction_gallery.css">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+
+    <script src="scripts/include.min.js" defer></script>
+    <script src="scripts/introduction_gallery.js" defer></script>
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <!--div to insert my header file neatly-->
+    <div data-include="components/header.html"></div>
+
+    <main>
+        <h2>Class Introduction Gallery</h2>
+
+        <!--class used to separate from others, works as an intro-->
+        <p class="intro-description">
+            Get to know our class! Explore everyone's introductions,
+            pictures, favorite quotes, and more.
+        </p>
+
+        <p id="gallery-status">Loading introductions...</p>
+
+        <!--class works to separate the style of the gallery from the rest of the page-->
+        <section id="introduction-gallery" class="gallery">
+            <!-- Introduction cards are generated using JavaScript -->
+        </section>
+    </main>
+
+    <!--another div to insert my footer file neatly-->
+    <div data-include="components/footer.html"></div>
+</body>
+</html>
