@@ -395,3 +395,65 @@ body.introduction-site {
         font-size: 1.4em;
     }
 }
+
+
+
+/* About Page Styling */
+
+.about-intro,
+.about-section {
+    background-color: #fff7f3;
+    border: 2px solid #967A6C;
+    border-radius: 15px;
+    padding: 25px;
+    margin: 25px auto;
+    max-width: 900px;
+    box-shadow: 0 4px 10px rgba(77, 56, 47, 0.10);
+}
+
+.about-intro {
+    text-align: center;
+}
+
+.about-section h3,
+.about-intro h3 {
+    color: #4D382F;
+    text-align: center;
+    margin-top: 0;
+}
+
+.about-section p,
+.about-intro p {
+    color: #4D382F;
+    line-height: 1.7;
+}
+
+.about-section ul {
+    color: #4D382F;
+    line-height: 2;
+    padding-left: 30px;
+}
+
+.about-section li::marker {
+    color: #967A6C;
+}
+
+.about-intro a,
+.about-section a {
+    color: #967A6C;
+    font-weight: bold;
+}
+
+.about-intro a:hover,
+.about-section a:hover {
+    color: #4D382F;
+}
+
+/* Centers and limits the size of the decorative snake image on the About page. */
+.about-image {
+    display: block;
+    width: 180px;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+}
