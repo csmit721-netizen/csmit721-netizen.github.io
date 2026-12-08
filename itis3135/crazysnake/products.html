@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Crazy Snake | Our Products</title>
+
+    <link rel="stylesheet" href="styles/default.css">
+    <link rel="icon" href="images/snake-mascot.png.png">
+
+    <script src="scripts/components.js" defer></script>
+    <script src="scripts/main.js" defer></script>
+
+    <!-- Accumulus must be the last script in the head. -->
+    <script src="https://lint.page/kit/4d0fe3.js"
+            crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <!-- This div loads the shared header component. -->
+    <div data-include="components/header.html"></div>
+
+    <main>
+        <h2>Our Products</h2>
+
+        <p>
+            Welcome to the Crazy Snake shop! We offer a focused
+            selection of frozen-thawed feeders and basic supplies for
+            pet snake owners. Our products are organized by type so
+            customers can easily explore their options.
+        </p>
+
+        <p>
+            Every snake has different nutritional needs, so
+            customers should choose feeders based on their individual pet's
+            size, age, and feeding requirements. When in doubt,
+            consult a qualified reptile veterinarian.
+        </p>
+
+        <section class="product-section">
+            <h3>Find Your Snake's Next Meal</h3>
+
+            <!-- This div groups the filter buttons used to sort products. -->
+            <div class="filter-controls">
+                <!-- These classes style the buttons, and data-filter values
+                     allow JavaScript to filter the product cards. -->
+                <button class="filter-button active"
+                        data-filter="all" type="button">
+                    All Products
+                </button>
+
+                <button class="filter-button"
+                        data-filter="mice" type="button">
+                    Mice
+                </button>
+
+                <button class="filter-button"
+                        data-filter="rats" type="button">
+                    Rats
+                </button>
+
+                <button class="filter-button"
+                        data-filter="supplies" type="button">
+                    Supplies
+                </button>
+            </div>
+
+            <!-- This div uses the product-grid class to arrange product cards. -->
+            <div class="product-grid">
+                <article class="product-card" data-category="mice">
+                    <img src="images/pinky-mice.jpg.png"
+                         alt="Pinky feeder mouse">
+
+                    <h3>Pinky Mice</h3>
+                    <p>Small feeder mice for appropriately sized snakes.</p>
+                    <span class="product-label">Mice</span>
+                </article>
+
+                <article class="product-card" data-category="mice">
+                    <img src="images/fuzzy-mice.jpg.png"
+                         alt="Fuzzy feeder mouse">
+
+                    <h3>Fuzzy Mice</h3>
+                    <p>A slightly larger feeder option.</p>
+                    <span class="product-label">Mice</span>
+                </article>
+
+                <article class="product-card" data-category="rats">
+                    <img src="images/feeder-rats.jpg.png"
+                         alt="Feeder rat">
+
+                    <h3>Feeder Rats</h3>
+                    <p>Larger feeder options for appropriately sized snakes.</p>
+                    <span class="product-label">Rats</span>
+                </article>
+
+                <article class="product-card" data-category="supplies">
+                    <img src="images/feeding-supplies.jpg.png"
+                         alt="Snake feeding supplies and tongs">
+
+                    <h3>Feeding Supplies</h3>
+                    <p>Helpful tools for a convenient feeding routine.</p>
+                    <span class="product-label">Supplies</span>
+                </article>
+            </div>
+
+            <!-- This ID lets JavaScript update the filter status message. -->
+            <p id="filter-message" aria-live="polite">
+                Showing all products.
+            </p>
+        </section>
+
+        <!-- The closing class provides consistent styling for the final section. -->
+        <section class="closing">
+            <h3>Crazy Snake: Choose the Right Feeder</h3>
+
+            <p>
+                Always select an appropriately sized feeder based
+                on your snake's individual needs. Visit our feeding
+                guide for more information.
+            </p>
+
+            <a class="button" href="feeding.html">
+                Explore the Feeding Guide
+            </a>
+        </section>
+    </main>
+
+    <!-- This div loads the shared footer component. -->
+    <div data-include="components/footer.html"></div>
+
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js"
+            defer></script>
+
+</body>
+</html>

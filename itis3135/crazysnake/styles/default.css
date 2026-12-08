@@ -1,0 +1,415 @@
+/* Crazy Snake - Main Stylesheet
+   Warm beige, sage green, and forest green theme. */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+/* General styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 1100px;
+    margin: 0 auto;
+    background-color: #FAF7EF;
+    color: #354333;
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.7;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+h1,
+h2,
+h3 {
+    color: #354333;
+    font-family: 'Playfair Display', Georgia, serif;
+    line-height: 1.3;
+}
+
+h2 {
+    font-size: 2em;
+}
+
+main {
+    max-width: 1150px;
+    margin: 40px auto;
+    padding: 0 25px;
+}
+
+/* Header and branding */
+header {
+    background-color: #E9DCC4;
+    padding: 22px 20px;
+    text-align: center;
+    border-bottom: 4px solid #C6D0B9;
+}
+
+.header-brand {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 18px;
+}
+
+.header-brand img {
+    width: 95px;
+    height: 95px;
+    object-fit: contain;
+}
+
+.header-brand h1 {
+    margin: 0;
+    font-size: 2.7em;
+}
+
+.header-brand p {
+    margin: 0;
+    color: #65745B;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+nav a {
+    background-color: #C6D0B9;
+    color: #354333;
+    padding: 9px 17px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+nav a:hover,
+nav a:focus {
+    background-color: #65745B;
+    color: white; /* White text provides contrast against the darker background. */
+}
+
+/* Homepage hero */
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    background-color: #E9DCC4;
+    padding: 35px;
+    border-radius: 20px;
+    margin-bottom: 45px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero img {
+    width: 43%;
+    border-radius: 16px;
+    object-fit: cover;
+}
+
+/* Buttons */
+.button {
+    display: inline-block;
+    background-color: #65745B;
+    color: white; /* White text provides contrast against the green button. */
+    padding: 11px 22px;
+    border: none;
+    border-radius: 25px;
+    margin-top: 12px;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.button:hover,
+.button:focus {
+    background-color: #354333;
+}
+
+/* Sections and images */
+.featured,
+.slideshow-section,
+.product-section,
+.faq-section,
+.contact-section {
+    margin: 45px 0;
+}
+
+.content-section {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    background-color: #F0E7D7;
+    padding: 30px;
+    border-radius: 18px;
+    margin: 30px 0;
+}
+
+.content-section img {
+    width: 38%;
+    max-height: 350px;
+    object-fit: contain;
+    border-radius: 14px;
+}
+
+.content-section div {
+    flex: 1;
+}
+
+.reverse {
+    flex-direction: row-reverse;
+}
+
+/* Product cards */
+.product-grid,
+.tip-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin: 25px 0;
+}
+
+.product-card,
+.tip-grid article {
+    background-color: #E9DCC4;
+    padding: 20px;
+    border-radius: 17px;
+    text-align: center;
+}
+
+.product-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: contain;
+    background-color: #FAF7EF;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+.product-card h3 {
+    margin-bottom: 5px;
+}
+
+.product-label {
+    display: inline-block;
+    background-color: #C6D0B9;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.85em;
+    font-weight: 600;
+}
+
+/* Product filtering */
+.filter-controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.filter-button {
+    background-color: #E9DCC4;
+    color: #354333;
+    padding: 10px 18px;
+    border: 1px solid #65745B;
+    border-radius: 25px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.filter-button:hover,
+.filter-button.active {
+    background-color: #65745B;
+    color: white; /* White text provides contrast against the green button. */
+}
+
+.product-card.hidden {
+    display: none;
+}
+
+/* Slideshow */
+.slideshow {
+    max-width: 750px;
+    margin: auto;
+    background-color: #E9DCC4;
+    padding: 20px;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.slideshow img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.slide-controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.slide-controls button {
+    background-color: #65745B;
+    color: white; /* White text provides contrast against the green button. */
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+/* FAQ accordion */
+.faq-item {
+    background-color: #E9DCC4;
+    margin: 15px 0;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.faq-question {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    width: 100%;
+    padding: 18px;
+    background-color: transparent;
+    color: #354333;
+    border: none;
+    text-align: left;
+    font-size: 1.05em;
+    font-family: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.faq-question:hover {
+    background-color: #C6D0B9;
+}
+
+.faq-answer {
+    padding: 0 18px 15px;
+}
+
+/* Closing sections */
+.closing {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    background-color: #C6D0B9;
+    padding: 28px;
+    border-radius: 18px;
+    margin: 45px 0;
+}
+
+.closing img {
+    width: 120px;
+    object-fit: contain;
+}
+
+/* Contact form */
+.contact-section {
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #F0E7D7;
+    padding: 30px;
+    border-radius: 18px;
+}
+
+.contact-section label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+.contact-section input,
+.contact-section textarea {
+    width: 100%;
+    padding: 12px;
+    background-color: #FAF7EF;
+    border: 1px solid #8FA58A;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 1em;
+}
+
+.contact-section textarea {
+    resize: vertical;
+}
+
+.form-note {
+    color: #65745B;
+    font-size: 0.9em;
+}
+
+/* Footer */
+footer {
+    background-color: #354333;
+    color: #FAF7EF;
+    padding: 25px;
+    margin-top: 50px;
+    text-align: center;
+}
+
+footer p {
+    margin: 5px;
+}
+
+footer strong {
+    color: #C6D0B9;
+}
+
+/* Responsive design */
+@media screen and (max-width: 750px) {
+    .header-brand {
+        flex-direction: column;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav a {
+        width: 85%;
+    }
+
+    .hero,
+    .content-section,
+    .reverse,
+    .closing {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero img,
+    .content-section img {
+        width: 100%;
+    }
+
+    .product-grid,
+    .tip-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .slideshow img {
+        height: 250px;
+    }
+}

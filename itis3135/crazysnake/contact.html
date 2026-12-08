@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Crazy Snake | Contact Us</title>
+
+    <link rel="stylesheet" href="styles/default.css">
+    <link rel="icon" href="images/favicon.ico.png">
+
+    <script src="scripts/components.js" defer></script>
+    <script src="scripts/main.js" defer></script>
+
+    <!-- Accumulus is placed last in the head as required by the validator. -->
+    <script src="https://lint.page/kit/4d0fe3.js"
+            crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <!-- This div loads the shared header component from the components folder. -->
+    <div data-include="components/header.html"></div>
+
+    <main>
+        <h2>Contact Us</h2>
+
+        <section class="content-section">
+            <img src="images/crazy-snake-logo.png.png"
+                 alt="Crazy Snake cartoon mascot">
+
+            <!-- This div groups the introductory text beside the image. -->
+            <div>
+                <h3>We'd Love to Hear from You!</h3>
+
+                <p>
+                    Have a question about our products or need
+                    help finding something for your pet?
+                    Crazy Snake is here to help.
+                </p>
+
+                <p>
+                    Use the contact form below to send us a message.
+                    Whether you have a question about feeder options
+                    or our shop, we would be happy to hear from you.
+                </p>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <h3>Crazy Snake: Send Us a Message</h3>
+
+            <!-- The contact-form ID allows JavaScript to identify and handle the form. -->
+            <form id="contact-form">
+                <!-- These labels and input IDs connect each field to its description. -->
+                <label for="customer-name">Your Name</label>
+                <input type="text" id="customer-name"
+                       name="customer-name" required>
+
+                <label for="customer-email">Email Address</label>
+                <input type="email" id="customer-email"
+                       name="customer-email" required>
+
+                <label for="customer-message">Your Message</label>
+                <textarea id="customer-message"
+                          name="customer-message"
+                          rows="5" required></textarea>
+
+                <button class="button" type="submit">
+                    Send Message
+                </button>
+
+                <!-- This paragraph ID gives JavaScript a place to display form feedback. -->
+                <p id="form-message" aria-live="polite"></p>
+            </form>
+
+            <!-- The form-note class provides separate styling for the demonstration notice. -->
+            <p class="form-note">
+                This is a demonstration contact form.
+                Messages are not actually transmitted.
+            </p>
+        </section>
+
+        <!-- The closing class provides consistent styling for the final section. -->
+        <section class="closing">
+            <h3>Crazy Snake: Thanks for Stopping By!</h3>
+            <p>
+                We appreciate your interest in our little snake food
+                shop. Remember, a little wild goes a long way!
+            </p>
+        </section>
+    </main>
+
+    <!-- This div loads the shared footer component from the components folder. -->
+    <div data-include="components/footer.html"></div>
+
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js"
+            defer></script>
+</body>
+</html>
