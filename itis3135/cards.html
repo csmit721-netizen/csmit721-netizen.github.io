@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Christa Smith's Crazy Snake | ITIS3135 | Playing Cards Project</title>
+
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styles/default.css">
+
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <!-- This div has an ID so JavaScript can insert the shared header component. -->
+    <div id="header"></div>
+
+    <main>
+        <h2>Playing Cards Project</h2>
+
+        <p>
+            Welcome to the Crazy Snake collection! Explore six different snake
+            species and learn a little about their appearance, habitats, and
+            interesting characteristics.
+        </p>
+
+        <!-- The card-grid class organizes all six snake cards into a responsive grid. -->
+        <section class="card-grid" aria-label="Snake species collection">
+
+            <!-- Each snake-card class gives the cards consistent styling and layout. -->
+            <section class="snake-card">
+                <figure>
+                    <img src="images/ball-python.jpg" alt="Ball python curled up">
+                    <figcaption>Ball Python</figcaption>
+                </figure>
+
+                <p><strong>Scientific Name:</strong> Python regius</p>
+                <p><strong>Habitat:</strong> Grasslands and forests of West and Central Africa.</p>
+                <p><strong>Fun Fact:</strong> Ball pythons curl into a tight ball when they feel threatened.</p>
+            </section>
+
+            <section class="snake-card">
+                <figure>
+                    <img src="images/corn-snake.jpg" alt="Orange and red corn snake">
+                    <figcaption>Corn Snake</figcaption>
+                </figure>
+
+                <p><strong>Scientific Name:</strong> Pantherophis guttatus</p>
+                <p><strong>Habitat:</strong> Forests, fields, and grasslands in the southeastern United States.</p>
+                <p><strong>Fun Fact:</strong> Corn snakes are excellent climbers and are known for their colorful patterns.</p>
+            </section>
+
+            <section class="snake-card">
+                <figure>
+                    <img src="images/king-snake.jpg" alt="Black and white patterned kingsnake">
+                    <figcaption>King Snake</figcaption>
+                </figure>
+
+                <p><strong>Scientific Name:</strong> Lampropeltis</p>
+                <p><strong>Habitat:</strong> Forests, grasslands, deserts, and wetlands throughout the Americas.</p>
+                <p><strong>Fun Fact:</strong> Kingsnakes can eat other snakes, including venomous ones.</p>
+            </section>
+
+            <section class="snake-card">
+                <figure>
+                    <img src="images/boa-constrictor.jpg" alt="Boa constrictor resting on a branch">
+                    <figcaption>Boa Constrictor</figcaption>
+                </figure>
+
+                <p><strong>Scientific Name:</strong> Boa constrictor</p>
+                <p><strong>Habitat:</strong> Tropical forests, grasslands, and dry areas of Central and South America.</p>
+                <p><strong>Fun Fact:</strong> Boa constrictors use their strong bodies to squeeze and subdue their prey.</p>
+            </section>
+
+            <section class="snake-card">
+                <figure>
+                    <img src="images/green-tree-python.jpg" alt="Bright green tree python resting on a branch">
+                    <figcaption>Green Tree Python</figcaption>
+                </figure>
+
+                <p><strong>Scientific Name:</strong> Morelia viridis</p>
+                <p><strong>Habitat:</strong> Rainforests of New Guinea, Indonesia, and northern Australia.</p>
+                <p><strong>Fun Fact:</strong> Green tree pythons spend much of their time wrapped around tree branches.</p>
+            </section>
+
+            <section class="snake-card">
+                <figure>
+                    <img src="images/rattlesnake.jpg" alt="Western diamondback rattlesnake">
+                    <figcaption>Western Diamondback Rattlesnake</figcaption>
+                </figure>
+
+                <p><strong>Scientific Name:</strong> Crotalus atrox</p>
+                <p><strong>Habitat:</strong> Deserts, grasslands, and rocky areas of the southwestern United States.</p>
+                <p><strong>Fun Fact:</strong> Its rattle creates a warning sound when the snake feels threatened.</p>
+            </section>
+
+        </section>
+    </main>
+
+    <!-- This div has an ID so JavaScript can insert the shared footer component. -->
+    <div id="footer"></div>
+
+    <script>
+        fetch("components/header.html")
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById("header").innerHTML = data;
+            });
+
+        fetch("components/footer.html")
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById("footer").innerHTML = data;
+            });
+    </script>
+</body>
+</html>

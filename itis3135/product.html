@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Christa Smith's Crazy Snake | ITIS3135 | Product Landing Page</title>
+
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styles/default.css">
+
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <!-- This header element provides a location for the shared header component. -->
+    <header id="header"></header>
+
+    <main>
+        <div class="product-container">
+
+            <section class="product-header">
+                <h2>Product Landing Page</h2>
+
+                <p>
+                    Explore the world of snakes with Crazy Snake! Learn about
+                    different species, discover their habitats, and find out
+                    what makes these reptiles so interesting.
+                </p>
+
+                <!-- This image introduces the educational snake guide. -->
+                <img
+                    src="images/green-tree-python.jpg"
+                    alt="Green tree python resting on a branch"
+                    class="product-image"
+                >
+            </section>
+
+            <nav class="product-nav" aria-label="Product page navigation">
+                <a href="#features">Features</a>
+                <a href="#learn">Learn About Snakes</a>
+                <a href="#video">Watch Video</a>
+                <a href="#signup">Stay Updated</a>
+            </nav>
+
+            <section class="product-feature" id="features">
+                <h3>What Does Crazy Snake Offer?</h3>
+
+                <p>
+                    Crazy Snake is an educational guide designed to make
+                    learning about snakes simple and interesting. Visitors
+                    can explore different species and learn about their
+                    unique characteristics.
+                </p>
+
+                <ul>
+                    <li>Explore different snake species and their appearances.</li>
+                    <li>Learn about snake habitats and diets.</li>
+                    <li>Discover interesting facts about snake behavior.</li>
+                    <li>Understand how snakes fit into their ecosystems.</li>
+                </ul>
+
+                <img
+                    src="images/corn-snake.jpg"
+                    alt="Colorful corn snake"
+                    class="product-image"
+                >
+            </section>
+
+            <section class="product-feature" id="learn">
+                <h3>Discover Different Species</h3>
+
+                <p>
+                    From the colorful corn snake to the powerful boa constrictor,
+                    every snake species has its own characteristics and
+                    adaptations. Crazy Snake introduces visitors to several
+                    species and helps explain what makes each one unique.
+                </p>
+
+                <img
+                    src="images/boa-constrictor.jpg"
+                    alt="Boa constrictor resting on a branch"
+                    class="product-image"
+                >
+            </section>
+
+            <section class="product-feature">
+                <h3>Why Learn About Snakes?</h3>
+
+                <p>
+                    Snakes are an important part of the environment. They help
+                    control animal populations and contribute to balanced
+                    ecosystems. Learning about them can also help people
+                    understand how to safely share outdoor spaces with wildlife.
+                </p>
+
+                <img
+                    src="images/rattlesnake.jpg"
+                    alt="Western diamondback rattlesnake"
+                    class="product-image"
+                >
+            </section>
+
+            <section class="product-feature">
+                <h3>Watch and Learn</h3>
+
+                <p>
+                    Watch an educational video to learn more about snakes,
+                    their environments, and their behaviors.
+                </p>
+
+                <!-- This iframe embeds an educational YouTube video. -->
+                <iframe
+                    id="video"
+                    class="product-video"
+                    src="https://www.youtube-nocookie.com/embed/sVC7bpi54fQ"
+                    title="Educational snake video"
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen>
+                </iframe>
+            </section>
+
+            <section class="product-signup" id="signup">
+                <h3>Stay Updated!</h3>
+
+                <p>
+                    Interested in learning more about snakes? Enter your
+                    email address to stay connected with the Crazy Snake guide.
+                </p>
+
+                <form id="form" action="#" method="get">
+                    <label for="email">Email Address:</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email address"
+                        required
+                    >
+
+                    <button type="submit" id="submit">Sign Up</button>
+                </form>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- This footer element provides a location for the shared footer component. -->
+    <footer id="footer"></footer>
+
+    <script>
+        // Load the shared header and footer components.
+        async function loadComponents() {
+            try {
+                const headerResponse = await fetch("components/header.html");
+
+                if (!headerResponse.ok) {
+                    throw new Error("Unable to load the header.");
+                }
+
+                const headerContent = await headerResponse.text();
+                document.getElementById("header").innerHTML = headerContent;
+
+                const footerResponse = await fetch("components/footer.html");
+
+                if (!footerResponse.ok) {
+                    throw new Error("Unable to load the footer.");
+                }
+
+                const footerContent = await footerResponse.text();
+                document.getElementById("footer").innerHTML = footerContent;
+
+            } catch (error) {
+                console.error("Error loading page components:", error);
+            }
+        }
+
+        loadComponents();
+    </script>
+</body>
+</html>

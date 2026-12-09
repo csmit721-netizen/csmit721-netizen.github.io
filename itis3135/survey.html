@@ -1,19 +1,133 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Survey | ITIS3135 | Christa Smith</title>
-    <link rel="stylesheet" href="default.css">
+
+    <title>Christa Smith's Crazy Snake | ITIS3135 | Snake Survey</title>
+
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styles/default.css">
+
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 </head>
+
 <body>
+    <!-- This div uses an ID so JavaScript can insert the shared header component. -->
     <div id="header"></div>
 
     <main>
-        <h2>Survey Form</h2>
+        <div class="survey-container">
+            <h2>Snake Survey</h2>
+
+            <p class="survey-intro">
+                We want to know what you think about snakes! Take this quick survey
+                and share your favorite species, interests, and experiences.
+            </p>
+
+            <!-- This image adds a visual element to the snake survey page. -->
+            <img
+                src="images/snake-survey.jpg"
+                alt="A snake resting on a branch"
+                class="survey-image"
+            >
+
+            <!-- The survey-form class organizes and styles the form fields. -->
+            <form class="survey-form" action="#" method="post">
+
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                <label for="email">Your Email:</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                <label for="experience">How familiar are you with snakes?</label>
+                <select id="experience" name="experience" required>
+                    <option value="">Choose one</option>
+                    <option value="beginner">Not very familiar</option>
+                    <option value="somewhat">Somewhat familiar</option>
+                    <option value="familiar">Pretty familiar</option>
+                    <option value="expert">Very familiar</option>
+                </select>
+
+                <label for="favorite">What is your favorite type of snake?</label>
+                <select id="favorite" name="favorite" required>
+                    <option value="">Choose a snake</option>
+                    <option value="ball-python">Ball Python</option>
+                    <option value="corn-snake">Corn Snake</option>
+                    <option value="king-snake">King Snake</option>
+                    <option value="boa-constrictor">Boa Constrictor</option>
+                    <option value="green-tree-python">Green Tree Python</option>
+                    <option value="rattlesnake">Rattlesnake</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <fieldset>
+                    <legend>What would you like to learn about?</legend>
+
+                    <label class="choice">
+                        <input type="checkbox" name="interests" value="habitats">
+                        Snake habitats
+                    </label>
+
+                    <label class="choice">
+                        <input type="checkbox" name="interests" value="diet">
+                        Snake diets
+                    </label>
+
+                    <label class="choice">
+                        <input type="checkbox" name="interests" value="species">
+                        Different snake species
+                    </label>
+
+                    <label class="choice">
+                        <input type="checkbox" name="interests" value="behavior">
+                        Snake behavior
+                    </label>
+
+                    <label class="choice">
+                        <input type="checkbox" name="interests" value="care">
+                        Snake care and ownership
+                    </label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Would you ever own a pet snake?</legend>
+
+                    <label class="choice">
+                        <input type="radio" name="pet-snake" value="yes" required>
+                        Yes!
+                    </label>
+
+                    <label class="choice">
+                        <input type="radio" name="pet-snake" value="maybe">
+                        Maybe
+                    </label>
+
+                    <label class="choice">
+                        <input type="radio" name="pet-snake" value="no">
+                        No, thanks!
+                    </label>
+                </fieldset>
+
+                <label for="comments">Any other thoughts about snakes?</label>
+                <textarea
+                    id="comments"
+                    name="comments"
+                    placeholder="Share your thoughts here..."
+                ></textarea>
+
+                <div class="survey-buttons">
+                    <button type="submit">Submit Survey</button>
+                    <button type="reset">Clear Form</button>
+                </div>
+
+            </form>
+        </div>
     </main>
 
+    <!-- This div uses an ID so JavaScript can insert the shared footer component. -->
     <div id="footer"></div>
 
     <script>

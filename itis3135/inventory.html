@@ -1,19 +1,128 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Survey | ITIS3135 | Christa Smith</title>
-    <link rel="stylesheet" href="default.css">
+
+    <title>Christa Smith's Crazy Snake | ITIS3135 | Snake Inventory</title>
+
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styles/default.css">
+
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 </head>
+
 <body>
+    <!-- This div uses an ID so JavaScript can insert the shared header component. -->
     <div id="header"></div>
 
     <main>
-        <h2>Inventory Management</h2>
+        <div class="inventory-container">
+            <h2>Snake Inventory</h2>
+
+            <p class="inventory-intro">
+                Welcome to the Crazy Snake inventory! This collection includes
+                information about different snake species, their scientific names,
+                natural habitats, and diets.
+            </p>
+
+            <!-- This image displays one of the snake species in the inventory. -->
+            <img
+                src="images/ball-python.jpg"
+                alt="Ball python curled up"
+                class="survey-image"
+            >
+
+            <!-- This wrapper allows the inventory table to scroll on smaller screens. -->
+            <div class="inventory-table-wrapper">
+                <table class="inventory-table">
+                    <caption>Snake Species Information</caption>
+
+                    <thead>
+                        <tr>
+                            <th scope="col">Image</th>
+                            <th scope="col">Species</th>
+                            <th scope="col">Scientific Name</th>
+                            <th scope="col">Habitat</th>
+                            <th scope="col">Diet</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>
+                                <img src="images/ball-python.jpg" alt="Ball python">
+                            </td>
+                            <td>Ball Python</td>
+                            <td>Python regius</td>
+                            <td>Grasslands and forests of Africa</td>
+                            <td>Small mammals and birds</td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <img src="images/corn-snake.jpg" alt="Corn snake">
+                            </td>
+                            <td>Corn Snake</td>
+                            <td>Pantherophis guttatus</td>
+                            <td>Forests and fields in the southeastern United States</td>
+                            <td>Rodents and small birds</td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <img src="images/king-snake.jpg" alt="Kingsnake">
+                            </td>
+                            <td>King Snake</td>
+                            <td>Lampropeltis</td>
+                            <td>Forests, grasslands, and deserts</td>
+                            <td>Rodents, lizards, and other snakes</td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <img src="images/boa-constrictor.jpg" alt="Boa constrictor">
+                            </td>
+                            <td>Boa Constrictor</td>
+                            <td>Boa constrictor</td>
+                            <td>Tropical forests and grasslands</td>
+                            <td>Small mammals and birds</td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <img src="images/green-tree-python.jpg" alt="Green tree python">
+                            </td>
+                            <td>Green Tree Python</td>
+                            <td>Morelia viridis</td>
+                            <td>Tropical rainforests</td>
+                            <td>Small mammals and birds</td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <img src="images/rattlesnake.jpg" alt="Western diamondback rattlesnake">
+                            </td>
+                            <td>Western Diamondback Rattlesnake</td>
+                            <td>Crotalus atrox</td>
+                            <td>Deserts and grasslands</td>
+                            <td>Rodents and small mammals</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="inventory-note">
+                <strong>Did you know?</strong>
+                Snakes are found in many different environments, including
+                deserts, forests, grasslands, and wetlands. Each species has
+                adaptations that help it survive in its habitat.
+            </div>
+        </div>
     </main>
 
+    <!-- This div uses an ID so JavaScript can insert the shared footer component. -->
     <div id="footer"></div>
 
     <script>

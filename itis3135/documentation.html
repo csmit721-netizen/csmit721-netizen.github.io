@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Christa Smith's Crazy Snake | ITIS3135 | Snake Documentation</title>
+
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styles/default.css">
+
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <!-- This div uses an ID so JavaScript can insert the shared header component. -->
+    <div id="header"></div>
+
+    <main>
+        <div class="documentation-container">
+
+            <section class="documentation-intro">
+                <h2>Snake Documentation</h2>
+
+                <p>
+                    Snakes are fascinating reptiles with unique adaptations
+                    that help them survive in different environments. This
+                    guide covers basic snake anatomy, habitats, diets,
+                    behavior, and safety.
+                </p>
+
+                <!-- This image introduces the snake documentation page. -->
+                <img
+                    src="images/green-tree-python.jpg"
+                    alt="Green tree python resting on a branch"
+                    class="documentation-image"
+                >
+            </section>
+
+            <section class="documentation-section">
+                <h3>Snake Anatomy</h3>
+
+                <p>
+                    Snakes have long bodies covered in scales. Unlike many
+                    other reptiles, they do not have legs. They use their
+                    muscles and belly scales to move across different surfaces.
+                </p>
+
+                <p>
+                    Snakes also use their forked tongues to collect scent
+                    particles from the environment. This helps them detect
+                    nearby prey and understand their surroundings.
+                </p>
+
+                <img
+                    src="images/ball-python.jpg"
+                    alt="Ball python showing its patterned scales"
+                    class="documentation-image"
+                >
+            </section>
+
+            <section class="documentation-section">
+                <h3>Habitats</h3>
+
+                <p>
+                    Snakes live in many environments around the world.
+                    Different species have adapted to survive in places
+                    with different temperatures, weather conditions, and
+                    food sources.
+                </p>
+
+                <ul>
+                    <li><strong>Forests:</strong> Many snakes live among trees, leaves, and vegetation.</li>
+                    <li><strong>Deserts:</strong> Some species can survive in hot and dry environments.</li>
+                    <li><strong>Grasslands:</strong> Open areas provide places to hunt and hide.</li>
+                    <li><strong>Wetlands:</strong> Some snakes live near rivers, ponds, and marshes.</li>
+                    <li><strong>Rainforests:</strong> Tree-dwelling snakes use branches and vegetation for shelter.</li>
+                </ul>
+            </section>
+
+            <section class="documentation-section">
+                <h3>Snake Diets</h3>
+
+                <p>
+                    Snakes are carnivores, meaning they eat other animals.
+                    Their diets depend on their species, size, and habitat.
+                </p>
+
+                <p>
+                    Smaller snakes may eat insects, frogs, or rodents,
+                    while larger snakes can eat birds and other mammals.
+                    Some species also eat other reptiles, including snakes.
+                </p>
+
+                <img
+                    src="images/king-snake.jpg"
+                    alt="Kingsnake with its distinctive patterned scales"
+                    class="documentation-image"
+                >
+            </section>
+
+            <section class="documentation-section">
+                <h3>Movement and Behavior</h3>
+
+                <p>
+                    Snakes use different movement techniques depending on
+                    their surroundings. They can slither across the ground,
+                    climb trees, swim, and move through narrow spaces.
+                </p>
+
+                <ul>
+                    <li>Some snakes spend most of their time on the ground.</li>
+                    <li>Tree-dwelling snakes are adapted for climbing and gripping branches.</li>
+                    <li>Some snakes use camouflage to blend into their surroundings.</li>
+                    <li>Many snakes avoid humans and prefer to stay hidden.</li>
+                </ul>
+            </section>
+
+            <section class="documentation-section">
+                <h3>Snake Safety</h3>
+
+                <p>
+                    Snakes play an important role in their ecosystems by
+                    helping control populations of rodents and other animals.
+                    It is important to respect them and observe them safely.
+                </p>
+
+                <ul>
+                    <li>Never attempt to handle an unfamiliar snake.</li>
+                    <li>Keep a safe distance when observing snakes outdoors.</li>
+                    <li>Do not try to capture or disturb wild snakes.</li>
+                    <li>If you find a snake inside your home, contact a qualified wildlife professional.</li>
+                </ul>
+            </section>
+
+            <section class="documentation-section">
+                <h3>Learn More</h3>
+
+                <p>
+                    For additional information about reptiles and snake
+                    conservation, visit the
+                    <a href="https://www.nationalgeographic.com/animals/reptiles">
+                        National Geographic reptiles section
+                    </a>.
+                </p>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- This div uses an ID so JavaScript can insert the shared footer component. -->
+    <div id="footer"></div>
+
+    <script>
+        fetch("components/header.html")
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById("header").innerHTML = data;
+            });
+
+        fetch("components/footer.html")
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById("footer").innerHTML = data;
+            });
+    </script>
+</body>
+</html>

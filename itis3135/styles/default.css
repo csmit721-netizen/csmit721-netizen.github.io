@@ -1,4 +1,11 @@
+/* =========================================
+   GENERAL STYLING
+   ========================================= */
 
+/* Keeps padding and borders included in element widths and heights. */
+* {
+    box-sizing: border-box;
+}
 
 /* =========================================
    INTRODUCTION FORM
@@ -55,7 +62,9 @@ body.introduction-page {
 /* Horizontal divider */
 .introduction-page hr,
 .introduction-page .page-divider {
-    border: 3px solid #967A6C;
+    border: 0;
+    border-top: 3px solid #967A6C;
+    margin: 20px 0;
 }
 
 /* Fieldsets */
@@ -79,8 +88,10 @@ body.introduction-page {
     margin-top: 14px;
 }
 
-/* Form inputs */
-.introduction-page input,
+/* Form inputs
+   Excludes checkboxes, radio buttons, and action buttons so they
+   do not stretch across the entire form. */
+.introduction-page input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not([type="reset"]):not([type="button"]),
 .introduction-page textarea {
     box-sizing: border-box;
     display: block;
@@ -95,8 +106,19 @@ body.introduction-page {
     color: #4D382F;
 }
 
+/* Keeps checkbox and radio inputs at their natural size. */
+.introduction-page input[type="checkbox"],
+.introduction-page input[type="radio"] {
+    width: auto;
+    display: inline-block;
+    margin-right: 8px;
+    accent-color: #967A6C;
+}
+
+/* Textarea sizing */
 .introduction-page textarea {
     min-height: 85px;
+    resize: vertical;
 }
 
 /* Image preview */
@@ -158,10 +180,10 @@ body.introduction-page {
     font-weight: bold;
 }
 
-.introduction-page .button-row button:hover {
+.introduction-page .button-row button:hover,
+.introduction-page .button-row button:focus {
     background-color: #967A6C;
-    /* the white is to separate the text box from the background */
-    color: #ffffff;
+    color: #ffffff; /* white to separate from rest*/
 }
 
 /* Generated output */
@@ -169,6 +191,7 @@ body.introduction-page {
     max-width: 900px;
     margin: 20px auto;
     text-align: center;
+    overflow-wrap: break-word;
 }
 
 .introduction-page #introduction-result figure {
@@ -199,14 +222,15 @@ body.crazy-snake-page {
     color: #4D382F;
     font-family: Arial, sans-serif;
     max-width: 1200px;
-    margin: auto;
+    margin: 0 auto;
     padding: 0 15px;
 }
 
 /* Divider */
 .crazy-snake-page hr {
-    border: 3px solid #967A6C;
-    margin: 20px;
+    border: 0;
+    border-top: 3px solid #967A6C;
+    margin: 20px 0;
 }
 
 /* Content */
@@ -246,10 +270,12 @@ body.crazy-snake-page {
     text-decoration: none;
 }
 
-.crazy-snake-page nav a:hover {
+.crazy-snake-page nav a:hover,
+.crazy-snake-page nav a:focus {
     color: #4D382F;
     text-decoration: underline;
 }
+
 
 
 /* =========================================
@@ -275,10 +301,7 @@ body.introduction-site {
     font-family: Georgia, "Times New Roman", serif;
 }
 
-.introduction-site h2 {
-    text-align: center;
-}
-
+.introduction-site h2,
 .introduction-site h3 {
     text-align: center;
 }
@@ -292,7 +315,9 @@ body.introduction-site {
 /* Divider */
 .introduction-site hr,
 .introduction-site .page-divider {
-    border: 3px solid #967A6C;
+    border: 0;
+    border-top: 3px solid #967A6C;
+    margin: 20px 0;
 }
 
 /* Paragraphs */
@@ -367,7 +392,7 @@ body.introduction-site {
    RESPONSIVE STYLING
    ========================================= */
 
-@media (max-width: 600px) {
+@media screen and (max-width: 600px) {
 
     /* Introduction Form */
     body.introduction-page {
@@ -376,6 +401,10 @@ body.introduction-site {
 
     .introduction-page main {
         padding: 4px;
+    }
+
+    .introduction-page fieldset {
+        padding: 14px;
     }
 
     /* Crazy Snake */
@@ -394,12 +423,28 @@ body.introduction-site {
     .crazy-snake-page h2 {
         font-size: 1.4em;
     }
+
+    /* Introduction Site */
+    body.introduction-site {
+        width: 94%;
+    }
+
+    .introduction-site main {
+        padding: 5px;
+    }
+
+    .introduction-site blockquote {
+        padding: 10px;
+    }
 }
 
 
 
-/* About Page Styling */
+/* =========================================
+   ABOUT PAGE STYLING
+   ========================================= */
 
+/* These classes create separate sections for About page content. */
 .about-intro,
 .about-section {
     background-color: #fff7f3;
@@ -411,10 +456,12 @@ body.introduction-site {
     box-shadow: 0 4px 10px rgba(77, 56, 47, 0.10);
 }
 
+/* Centers the introduction section. */
 .about-intro {
     text-align: center;
 }
 
+/* About page section headings */
 .about-section h3,
 .about-intro h3 {
     color: #4D382F;
@@ -422,12 +469,14 @@ body.introduction-site {
     margin-top: 0;
 }
 
+/* About page paragraphs */
 .about-section p,
 .about-intro p {
     color: #4D382F;
     line-height: 1.7;
 }
 
+/* About page lists */
 .about-section ul {
     color: #4D382F;
     line-height: 2;
@@ -438,6 +487,7 @@ body.introduction-site {
     color: #967A6C;
 }
 
+/* About page links */
 .about-intro a,
 .about-section a {
     color: #967A6C;
@@ -445,7 +495,9 @@ body.introduction-site {
 }
 
 .about-intro a:hover,
-.about-section a:hover {
+.about-section a:hover,
+.about-intro a:focus,
+.about-section a:focus {
     color: #4D382F;
 }
 
@@ -456,4 +508,696 @@ body.introduction-site {
     max-width: 100%;
     height: auto;
     margin: 20px auto;
+}
+
+
+
+/* =========================================
+   PLAYING CARDS PROJECT
+   ========================================= */
+
+/* The card grid keeps all six snake cards organized and responsive. */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 10px;
+}
+
+/* Each snake card has its own background, border, and spacing. */
+.snake-card {
+    background-color: #fff9f5;
+    border: 2px solid #d8b8aa;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 5px 12px rgba(77, 56, 47, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    min-width: 0;
+}
+
+/* Cards lift slightly when someone hovers over them. */
+.snake-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 20px rgba(77, 56, 47, 0.22);
+}
+
+/* Card headings stand out from the rest of the information. */
+.snake-card h3 {
+    color: #4D382F;
+    font-size: 1.4rem;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
+/* Images stay the same size and have rounded corners. */
+.snake-card img {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 14px;
+    border: 3px solid #ead5ca;
+}
+
+/* Removes extra default spacing around card figures. */
+.snake-card figure {
+    margin: 0;
+}
+
+/* Figure captions add a little space below each image. */
+.snake-card figcaption {
+    color: #967A6C;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+/* Card descriptions are easy to read and left aligned. */
+.snake-card p {
+    text-align: left;
+    line-height: 1.6;
+    font-size: 0.95rem;
+    color: #4D382F;
+}
+
+/* The labels inside each card are emphasized. */
+.snake-card strong {
+    color: #967A6C;
+}
+
+/* Tablet layout: two cards per row. */
+@media screen and (max-width: 850px) {
+    .card-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Phone layout: one card per row. */
+@media screen and (max-width: 550px) {
+    .card-grid {
+        grid-template-columns: 1fr;
+        padding: 10px;
+    }
+
+    .snake-card {
+        padding: 15px;
+    }
+}
+
+
+
+/* =========================================
+   SURVEY PAGE STYLING
+   ========================================= */
+
+/* Main survey container */
+.survey-container {
+    max-width: 850px;
+    width: 100%;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: #FFF9F5;
+    border: 2px solid #967A6C;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px rgba(77, 56, 47, 0.12);
+}
+
+/* Survey heading */
+.survey-container h2 {
+    text-align: center;
+    color: #4D382F;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+/* Introductory paragraph */
+.survey-intro {
+    text-align: center;
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+/* Survey image */
+.survey-image {
+    display: block;
+    width: 100%;
+    max-width: 550px;
+    height: 250px;
+    object-fit: cover;
+    margin: 20px auto;
+    border-radius: 15px;
+}
+
+/* Survey form layout */
+.survey-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* Survey labels */
+.survey-form label {
+    font-weight: bold;
+    color: #4D382F;
+}
+
+/* Text inputs, email inputs, dropdowns, and text areas */
+.survey-form input[type="text"],
+.survey-form input[type="email"],
+.survey-form select,
+.survey-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border: 1px solid #967A6C;
+    border-radius: 8px;
+    background-color: #FFFFFF; /* white to separate from rest */
+    color: #4D382F;
+    font-family: inherit;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+/* Textarea sizing */
+.survey-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* Fieldsets */
+.survey-form fieldset {
+    border: 1px solid #967A6C;
+    border-radius: 10px;
+    padding: 15px;
+    min-width: 0;
+}
+
+/* Fieldset legends */
+.survey-form legend {
+    font-weight: bold;
+    color: #4D382F;
+    padding: 0 8px;
+}
+
+/* Checkbox and radio labels */
+.survey-form .choice {
+    display: block;
+    margin: 10px 0;
+    font-weight: normal;
+}
+
+/* Checkbox and radio inputs */
+.survey-form input[type="checkbox"],
+.survey-form input[type="radio"] {
+    width: auto;
+    display: inline-block;
+    margin-right: 8px;
+    accent-color: #967A6C;
+}
+
+/* Submit and reset button layout */
+.survey-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+/* Survey buttons */
+.survey-buttons button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background-color: #967A6C;
+    color: #FFFFFF; /* white to separate from rest */
+    font-size: 16px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+/* Survey button hover and focus */
+.survey-buttons button:hover,
+.survey-buttons button:focus {
+    background-color: #4D382F;
+}
+
+/* Survey layout for smaller screens */
+@media screen and (max-width: 600px) {
+    .survey-container {
+        width: 100%;
+        margin: 15px auto;
+        padding: 18px;
+    }
+
+    .survey-image {
+        height: 190px;
+    }
+
+    .survey-buttons {
+        flex-direction: column;
+    }
+
+    .survey-buttons button {
+        width: 100%;
+    }
+}
+
+
+
+/* =========================================
+   ABOUT PAGE RESPONSIVE STYLING
+   ========================================= */
+
+@media screen and (max-width: 600px) {
+
+    .about-intro,
+    .about-section {
+        padding: 18px;
+        margin: 15px auto;
+    }
+
+    .about-image {
+        width: 150px;
+    }
+}
+
+
+/* =========================================
+   INVENTORY MANAGEMENT PAGE
+   ========================================= */
+
+/* Main inventory page content */
+.inventory-container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #FFF9F5;
+    border: 2px solid #967A6C;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px rgba(77, 56, 47, 0.12);
+}
+
+/* Inventory page heading */
+.inventory-container h2 {
+    color: #4D382F;
+    font-family: Georgia, "Times New Roman", serif;
+    text-align: center;
+}
+
+/* Inventory introduction */
+.inventory-intro {
+    text-align: center;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* Inventory table wrapper allows horizontal scrolling on smaller screens. */
+.inventory-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* Inventory table */
+.inventory-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px auto;
+    background-color: #FFFFFF; /* white to separate from rest */
+}
+
+/* Table headings and cells */
+.inventory-table th,
+.inventory-table td {
+    border: 1px solid #967A6C;
+    padding: 14px;
+    text-align: left;
+}
+
+/* Table headings */
+.inventory-table th {
+    background-color: #967A6C;
+    color: #FFFFFF; /* white to separate from rest */
+    text-align: center;
+}
+
+/* Alternating table row colors */
+.inventory-table tbody tr:nth-child(even) {
+    background-color: #F9EAE4;
+}
+
+/* Table row hover effect */
+.inventory-table tbody tr:hover {
+    background-color: #F2D3CB;
+}
+
+/* Inventory images */
+.inventory-table img {
+    display: block;
+    width: 100px;
+    height: 75px;
+    object-fit: cover;
+    margin: 0 auto;
+    border-radius: 8px;
+    border: 2px solid #ead5ca;
+}
+
+/* Inventory table captions */
+.inventory-table caption {
+    font-weight: bold;
+    color: #4D382F;
+    margin-bottom: 12px;
+}
+
+/* Inventory page notes */
+.inventory-note {
+    background-color: #F2D3CB;
+    border-left: 5px solid #967A6C;
+    padding: 15px;
+    margin-top: 25px;
+    border-radius: 8px;
+    line-height: 1.6;
+}
+
+/* Inventory responsive layout */
+@media screen and (max-width: 650px) {
+    .inventory-container {
+        padding: 15px;
+        margin: 15px auto;
+    }
+
+    .inventory-table th,
+    .inventory-table td {
+        padding: 9px;
+        font-size: 0.9rem;
+    }
+
+    .inventory-table img {
+        width: 75px;
+        height: 60px;
+    }
+}
+
+
+
+/* =========================================
+   DOCUMENTATION PAGE
+   ========================================= */
+
+/* Main documentation container */
+.documentation-container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 25px;
+}
+
+/* Documentation page introduction */
+.documentation-intro {
+    background-color: #FFF9F5;
+    border: 2px solid #967A6C;
+    border-radius: 18px;
+    padding: 25px;
+    text-align: center;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 12px rgba(77, 56, 47, 0.12);
+}
+
+/* Documentation page heading */
+.documentation-container h2 {
+    color: #4D382F;
+    font-family: Georgia, "Times New Roman", serif;
+    text-align: center;
+}
+
+/* Individual documentation sections */
+.documentation-section {
+    background-color: #FFF9F5;
+    border: 2px solid #d8b8aa;
+    border-radius: 15px;
+    padding: 22px;
+    margin: 22px 0;
+    box-shadow: 0 3px 9px rgba(77, 56, 47, 0.10);
+}
+
+/* Documentation section headings */
+.documentation-section h3 {
+    color: #4D382F;
+    font-family: Georgia, "Times New Roman", serif;
+    margin-top: 0;
+}
+
+/* Documentation paragraphs */
+.documentation-section p {
+    color: #4D382F;
+    line-height: 1.7;
+}
+
+/* Documentation lists */
+.documentation-section ul,
+.documentation-section ol {
+    color: #4D382F;
+    line-height: 1.8;
+    padding-left: 30px;
+}
+
+/* Documentation list spacing */
+.documentation-section li {
+    margin-bottom: 8px;
+}
+
+/* Documentation links */
+.documentation-container a {
+    color: #967A6C;
+    font-weight: bold;
+}
+
+.documentation-container a:hover,
+.documentation-container a:focus {
+    color: #4D382F;
+}
+
+/* Documentation image */
+.documentation-image {
+    display: block;
+    width: 100%;
+    max-width: 550px;
+    height: 260px;
+    object-fit: cover;
+    margin: 20px auto;
+    border-radius: 15px;
+    border: 3px solid #ead5ca;
+}
+
+/* Documentation page responsive layout */
+@media screen and (max-width: 600px) {
+    .documentation-container {
+        padding: 10px;
+    }
+
+    .documentation-intro,
+    .documentation-section {
+        padding: 18px;
+    }
+
+    .documentation-image {
+        height: 190px;
+    }
+}
+
+
+
+/* =========================================
+   PRODUCT LANDING PAGE
+   ========================================= */
+
+/* Main product page container */
+.product-container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 25px;
+}
+
+/* Product landing page heading area */
+.product-header {
+    background-color: #FFF9F5;
+    border: 2px solid #967A6C;
+    border-radius: 20px;
+    padding: 35px 25px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(77, 56, 47, 0.12);
+}
+
+/* Product heading */
+.product-header h2 {
+    color: #4D382F;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2rem;
+}
+
+/* Product introduction */
+.product-header p {
+    max-width: 750px;
+    margin: 15px auto;
+    line-height: 1.7;
+}
+
+/* Product landing page image */
+.product-image {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    height: 300px;
+    object-fit: cover;
+    margin: 25px auto;
+    border-radius: 16px;
+    border: 3px solid #ead5ca;
+}
+
+/* Product navigation links */
+.product-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin: 25px auto;
+}
+
+.product-nav a {
+    color: #4D382F;
+    background-color: #F2D3CB;
+    border: 1px solid #967A6C;
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.product-nav a:hover,
+.product-nav a:focus {
+    background-color: #967A6C;
+    color: #FFFFFF;
+}
+
+/* Product feature sections */
+.product-feature {
+    background-color: #FFF9F5;
+    border: 2px solid #d8b8aa;
+    border-radius: 15px;
+    padding: 25px;
+    margin: 25px 0;
+    box-shadow: 0 3px 9px rgba(77, 56, 47, 0.10);
+}
+
+/* Product feature headings */
+.product-feature h3 {
+    color: #4D382F;
+    font-family: Georgia, "Times New Roman", serif;
+    text-align: center;
+}
+
+/* Product feature paragraphs */
+.product-feature p {
+    color: #4D382F;
+    line-height: 1.7;
+}
+
+/* Product feature lists */
+.product-feature ul {
+    color: #4D382F;
+    line-height: 1.8;
+    padding-left: 30px;
+}
+
+/* Product video */
+.product-video {
+    display: block;
+    width: 100%;
+    max-width: 700px;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    margin: 20px auto;
+    border: 3px solid #967A6C;
+    border-radius: 12px;
+}
+
+/* Product signup form */
+.product-signup {
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 25px;
+    background-color: #FFF9F5;
+    border: 2px solid #967A6C;
+    border-radius: 15px;
+    text-align: center;
+}
+
+/* Signup heading */
+.product-signup h3 {
+    color: #4D382F;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+/* Signup email field */
+.product-signup input[type="email"] {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 15px 0;
+    border: 1px solid #967A6C;
+    border-radius: 8px;
+    background-color: #FFFFFF; /* white to separate from rest */
+    color: #4D382F; 
+    font: inherit;
+}
+
+/* Signup button */
+.product-signup button {
+    background-color: #967A6C;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 25px;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Signup button hover and focus */
+.product-signup button:hover,
+.product-signup button:focus {
+    background-color: #4D382F;
+}
+
+/* Product page responsive layout */
+@media screen and (max-width: 600px) {
+    .product-container {
+        padding: 10px;
+    }
+
+    .product-header {
+        padding: 22px 15px;
+    }
+
+    .product-header h2 {
+        font-size: 1.6rem;
+    }
+
+    .product-image {
+        height: 200px;
+    }
+
+    .product-feature,
+    .product-signup {
+        padding: 18px;
+    }
+
+    .product-nav {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .product-nav a {
+        text-align: center;
+    }
 }
