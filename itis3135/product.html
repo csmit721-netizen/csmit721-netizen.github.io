@@ -14,12 +14,17 @@
 </head>
 
 <body>
-    <!-- This header element provides a location for the shared header component. -->
-    <header id="header"></header>
+    <!-- This header contains the shared site heading and navigation. -->
+    <header id="header">
+        <!-- This h1 identifies the website and appears first in the header. -->
+        <h1>Christa Smith's Crazy Snake | ITIS3135</h1>
+    </header>
 
     <main>
+        <!-- This div groups the product page content so it can share one layout. -->
         <div class="product-container">
 
+            <!-- This section groups the page introduction and its image. -->
             <section class="product-header">
                 <h2>Product Landing Page</h2>
 
@@ -29,7 +34,7 @@
                     what makes these reptiles so interesting.
                 </p>
 
-                <!-- This image introduces the educational snake guide. -->
+                <!-- This class applies the shared product image styling. -->
                 <img
                     src="images/green-tree-python.jpg"
                     alt="Green tree python resting on a branch"
@@ -37,6 +42,7 @@
                 >
             </section>
 
+            <!-- This navigation uses a class for the product page link styling. -->
             <nav class="product-nav" aria-label="Product page navigation">
                 <a href="#features">Features</a>
                 <a href="#learn">Learn About Snakes</a>
@@ -44,6 +50,7 @@
                 <a href="#signup">Stay Updated</a>
             </nav>
 
+            <!-- This ID allows the navigation link to jump to the features section. -->
             <section class="product-feature" id="features">
                 <h3>What Does Crazy Snake Offer?</h3>
 
@@ -68,6 +75,7 @@
                 >
             </section>
 
+            <!-- This ID provides a destination for the Learn About Snakes link. -->
             <section class="product-feature" id="learn">
                 <h3>Discover Different Species</h3>
 
@@ -85,6 +93,7 @@
                 >
             </section>
 
+            <!-- This class keeps the content consistent with the other feature sections. -->
             <section class="product-feature">
                 <h3>Why Learn About Snakes?</h3>
 
@@ -102,6 +111,7 @@
                 >
             </section>
 
+            <!-- This section contains the video and uses an ID for its navigation link. -->
             <section class="product-feature">
                 <h3>Watch and Learn</h3>
 
@@ -110,7 +120,7 @@
                     their environments, and their behaviors.
                 </p>
 
-                <!-- This iframe embeds an educational YouTube video. -->
+                <!-- This ID lets the navigation link jump directly to the video. -->
                 <iframe
                     id="video"
                     class="product-video"
@@ -122,6 +132,7 @@
                 </iframe>
             </section>
 
+            <!-- This ID provides a destination for the Stay Updated navigation link. -->
             <section class="product-signup" id="signup">
                 <h3>Stay Updated!</h3>
 
@@ -130,6 +141,7 @@
                     email address to stay connected with the Crazy Snake guide.
                 </p>
 
+                <!-- This form ID identifies the signup form, and the input ID connects its label. -->
                 <form id="form" action="#" method="get">
                     <label for="email">Email Address:</label>
 
@@ -141,6 +153,7 @@
                         required
                     >
 
+                    <!-- This ID identifies the form's submit button. -->
                     <button type="submit" id="submit">Sign Up</button>
                 </form>
             </section>
@@ -148,11 +161,13 @@
         </div>
     </main>
 
-    <!-- This footer element provides a location for the shared footer component. -->
-    <footer id="footer"></footer>
+    <!-- This footer contains the shared site footer content. -->
+    <footer id="footer">
+        <p>Christa Smith | ITIS3135</p>
+    </footer>
 
     <script>
-        // Load the shared header and footer components.
+        // This function loads the shared navigation and footer content into their existing elements.
         async function loadComponents() {
             try {
                 const headerResponse = await fetch("components/header.html");
@@ -162,6 +177,8 @@
                 }
 
                 const headerContent = await headerResponse.text();
+
+                // The header ID identifies where the shared header navigation is inserted.
                 document.getElementById("header").innerHTML = headerContent;
 
                 const footerResponse = await fetch("components/footer.html");
@@ -171,6 +188,8 @@
                 }
 
                 const footerContent = await footerResponse.text();
+
+                // The footer ID identifies where the shared footer content is inserted.
                 document.getElementById("footer").innerHTML = footerContent;
 
             } catch (error) {
